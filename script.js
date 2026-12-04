@@ -2,7 +2,7 @@
 const SALE_END = "2026-12-10T23:59:00+07:00";
 
 const CONFIG = {
-  apiUrl: "https://script.google.com/macros/s/AKfycbxraxvABabjWsS8S_T4dFribMAXrMZgVq-6xwsteAHA20NKkjrA9cLfQTFtFHlP0ATY/exec",
+  apiUrl: "https://script.google.com/macros/s/AKfycbwSr1OjIJkXwIiRNC4MEXZyRB3LrvgDBq_3uURqkCwKbJBFEa58G6IbArswAR4Sf8dU/exec",
   eventName: "Pagelaran Sastra 2026",
   location: "Auditorium Driyarkara, Sanata Dharma",
   contactWa: "089620331891",
